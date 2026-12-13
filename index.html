@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Linti &amp; Kwaha | #26.12.26</title>
+<meta name="description" content="You are invited to celebrate our union in marriage.">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="canonical" href="https://gocportfolio.github.io/rp2026/">
+<!-- Link preview (absolute URLs: update these 4 if the address ever changes) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Linti &amp; Kwaha">
+<meta property="og:title" content="Linti &amp; Kwaha | #26.12.26">
+<meta property="og:description" content="You are invited to celebrate our union in marriage.">
+<meta property="og:url" content="https://gocportfolio.github.io/rp2026/">
+<meta property="og:image" content="https://gocportfolio.github.io/rp2026/assets/og-image-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A sealed ivory envelope with a gold wax seal marked R &amp; P and the words You Are Invited">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Linti &amp; Kwaha | #26.12.26">
+<meta name="twitter:description" content="You are invited to celebrate our union in marriage.">
+<meta name="twitter:image" content="https://gocportfolio.github.io/rp2026/assets/og-image-2.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/hero-1.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/envelope-card.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="intro-active">
+<a class="skip-link" href="#main">Skip to invitation</a>
+
+<!-- ============ ENVELOPE INTRO ============ -->
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+  <div class="intro-bg"></div>
+  <button class="skip-btn" id="skipBtn" type="button">Skip</button>
+  <div class="env-stage" id="envStage">
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="env-card" id="envCard">
+        <div class="env-card-frame"><img id="envCardImg" src="assets/envelope-card.webp" width="840" height="980" alt="Linti and Kwaha"></div>
+      </div>
+      <div class="env-front">
+        <svg class="env-lines" viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 260L200 130 400 260" /><path d="M0 0L200 130 400 0" opacity="0"/></svg>
+      </div>
+      <div class="env-flap" id="envFlap"><svg viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400L200 136Z"/></svg></div>
+      <img class="env-sprig" src="assets/rings-rose-sm.webp" width="200" height="164" alt="" aria-hidden="true">
+      <button class="seal" id="seal" type="button" aria-label="Tap the seal to open the invitation">
+        <span class="seal-half seal-l"><span class="seal-face"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sealArt"/></svg></span></span>
+        <span class="seal-half seal-r"><span class="seal-face"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sealArt"/></svg></span></span>
+        <span class="sparkles" id="sparkles" aria-hidden="true"></span>
+      </button>
+      <div class="env-words">
+        <p class="env-guest" id="envGuest" hidden></p>
+        <p class="env-invited">YOU ARE INVITED</p>
+        <p class="env-hint" id="envHint">Tap the seal to open</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- shared SVG art -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3a1"/><stop offset=".45" stop-color="#c9a24b"/><stop offset="1" stop-color="#8d6a1f"/></linearGradient>
+    <symbol id="sealArt" viewBox="0 0 100 100">
+      <path d="M50 3l7 6 9-2 5 8 9 1 2 9 8 5-2 9 6 7-5 8 2 9-8 6-1 9-9 3-5 8-9-1-7 6-7-6-9 1-5-8-9-3-1-9-8-6 2-9-5-8 6-7-2-9 8-5 2-9 9-1 5-8 9 2z" fill="url(#goldG)"/>
+      <circle cx="50" cy="50" r="33" fill="none" stroke="#6b4d12" stroke-width="1.4" opacity=".7"/>
+      <g fill="#7a5a17" opacity=".85">
+        <g id="leafRing"><path d="M50 14c3 4 3 8 0 11-3-3-3-7 0-11z"/></g>
+        <use href="#leafRing" transform="rotate(30 50 50)"/><use href="#leafRing" transform="rotate(60 50 50)"/><use href="#leafRing" transform="rotate(90 50 50)"/><use href="#leafRing" transform="rotate(120 50 50)"/><use href="#leafRing" transform="rotate(150 50 50)"/><use href="#leafRing" transform="rotate(180 50 50)"/><use href="#leafRing" transform="rotate(210 50 50)"/><use href="#leafRing" transform="rotate(240 50 50)"/><use href="#leafRing" transform="rotate(270 50 50)"/><use href="#leafRing" transform="rotate(300 50 50)"/><use href="#leafRing" transform="rotate(330 50 50)"/>
+      </g>
+      <text x="50" y="57" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="19" font-weight="700" fill="#3a2706" data-cfg="seal">R &amp; P</text>
+    </symbol>
+    <symbol id="flourish" viewBox="0 0 220 24"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M4 12h76"/><path d="M140 12h76"/><path d="M88 12c5-8 11-8 16 0M116 12c-5-8-11-8-16 0M88 12c5 8 11 8 16 0M116 12c-5 8-11 8-16 0" opacity=".9"/></g><path d="M110 6l5 6-5 6-5-6z" fill="currentColor"/></symbol>
+    <symbol id="rings" viewBox="0 0 100 70"><g fill="none" stroke="url(#goldG)" stroke-width="5"><circle cx="38" cy="38" r="22"/><circle cx="62" cy="38" r="22"/></g><path d="M50 4l6 7-6 5-6-5z" fill="url(#goldG)"/></symbol>
+    <symbol id="spk-on" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12"/></symbol>
+    <symbol id="spk-off" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9l5 6M21 9l-5 6"/></symbol>
+  </defs>
+</svg>
+
+<button id="muteBtn" class="mute-btn" type="button" aria-label="Mute music" aria-pressed="false" hidden>
+  <svg width="22" height="22" aria-hidden="true"><use id="muteIcon" href="#spk-on"/></svg>
+</button>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<div id="page" class="page">
+<main id="main">
+
+  <!-- 1. HERO (smooth 3-image slider) -->
+  <header class="hero" id="hero" aria-label="Welcome">
+    <div class="hero-media" id="heroSlider" aria-roledescription="carousel" aria-label="Photos of Linti and Kwaha">
+      <div class="hero-slides" id="heroSlides"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Choose photo"></div>
+    </div>
+    <div class="hero-copy">
+      <p class="hero-hash gold-text" data-cfg="hashtag"></p>
+      <p class="hero-tag" data-cfg="tagline"></p>
+      <h1 class="hero-names">
+        <span class="hero-name script gold-text" data-cfg="bride.hero"></span>
+        <span class="hero-amp" aria-hidden="true">&amp;</span>
+        <span class="hero-name script gold-text" data-cfg="groom.hero"></span>
+      </h1>
+      <p class="hero-date" data-cfg="dateShort"></p>
+      <p class="hero-city" data-cfg="city"></p>
+      <a class="scroll-cue" href="#invitation" aria-label="Scroll to the invitation"><span></span></a>
+    </div>
+  </header>
+
+  <!-- 2. INVITATION CARD -->
+  <section class="sec sec-paper" id="invitation" aria-labelledby="invTitle">
+    <div class="card paper reveal">
+      <img class="orn orn-tl" src="assets/floral-bouquet.webp" width="560" height="559" alt="" loading="lazy" aria-hidden="true">
+      <img class="orn orn-br" src="assets/floral-bouquet.webp" width="560" height="559" alt="" loading="lazy" aria-hidden="true">
+      <div class="card-in">
+        <img class="card-rings" src="assets/rings-rose.webp" width="420" height="344" alt="Two gold wedding rings with a rose" loading="lazy">
+        <p class="card-hash gold-dark" data-cfg="hashtag"></p>
+        <p class="card-tag" data-cfg="tagline"></p>
+        <p class="guest-greet" id="cardGuest" hidden></p>
+        <h2 id="invTitle" class="eyebrow">With the consent and blessings of both families</h2>
+        <svg class="flourish gold-dark" width="150" height="16" aria-hidden="true"><use href="#flourish"/></svg>
+        <div class="person">
+          <p class="p-title" data-cfg="bride.title"></p>
+          <p class="p-given" data-cfg="bride.given"></p>
+          <p class="p-sur script gold-dark" data-cfg="bride.surname"></p>
+          <p class="p-par" data-cfg="bride.parents"></p>
+        </div>
+        <p class="amp script gold-dark" aria-hidden="true">&amp;</p>
+        <div class="person">
+          <p class="p-title" data-cfg="groom.title"></p>
+          <p class="p-given" data-cfg="groom.given"></p>
+          <p class="p-sur script gold-dark" data-cfg="groom.surname"></p>
+          <p class="p-par" data-cfg="groom.parents"></p>
+        </div>
+        <svg class="flourish gold-dark" width="150" height="16" aria-hidden="true"><use href="#flourish"/></svg>
+        <p class="eyebrow join">Joyfully invite you to celebrate our union in marriage on</p>
+        <p class="inv-date" data-cfg="dateLong"></p>
+        <p class="inv-time" data-cfg="timeLabel"></p>
+        <p class="eyebrow colours-h">Colours of the Day</p>
+        <ul class="swatches" id="swatchesMain" aria-label="Colours of the day"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. COUNTDOWN + CALENDAR -->
+  <section class="sec sec-dark" id="countdown" aria-labelledby="cdTitle">
+    <div class="wrap narrow reveal">
+      <h2 id="cdTitle" class="h-script script gold-text">Counting down</h2>
+      <div id="cdBox" class="cd" role="timer" aria-live="off">
+        <div class="cd-unit"><span class="cd-num" id="cdD">00</span><span class="cd-lbl">Days</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdH">00</span><span class="cd-lbl">Hours</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdM">00</span><span class="cd-lbl">Minutes</span></div>
+        <div class="cd-unit"><span class="cd-num" id="cdS">00</span><span class="cd-lbl">Seconds</span></div>
+      </div>
+      <p id="cdDone" class="cd-done script gold-text" hidden>We are married!</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" id="gcalBtn" href="#" target="_blank" rel="noopener">Add to Google Calendar</a>
+        <button class="btn btn-ghost" id="icsBtn" type="button">Apple / Outlook (.ics)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. VENUES -->
+  <section class="sec sec-paper" id="venues" aria-labelledby="venTitle">
+    <div class="wrap">
+      <h2 id="venTitle" class="h-sec reveal">Where &amp; When</h2>
+      <div class="venues" id="venueList"></div>
+    </div>
+  </section>
+
+  <!-- 5. FATHERS OF THE DAY -->
+  <section class="sec sec-dark" id="fathers" aria-labelledby="fodTitle">
+    <div class="wrap narrow reveal">
+      <h2 id="fodTitle" class="h-script script gold-text" data-cfg="fathers.label"></h2>
+      <ul class="fod" id="fodList"></ul>
+    </div>
+  </section>
+
+  <!-- 6. STORY -->
+  <section class="sec sec-paper" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <h2 id="storyTitle" class="h-sec reveal">Our Story</h2>
+      <p class="story-intro reveal" data-cfg="story.intro"></p>
+      <p class="story-intro reveal" data-cfg="story.intro2"></p>
+      <div class="timeline" id="timeline"></div>
+      <p class="story-close-label reveal gold-dark" data-cfg="story.closeLabel"></p>
+      <blockquote class="story-close reveal" data-cfg="story.closing"></blockquote>
+    </div>
+  </section>
+
+  <!-- 7. GALLERY -->
+  <section class="sec sec-dark" id="gallery" aria-labelledby="galTitle">
+    <div class="wrap">
+      <h2 id="galTitle" class="h-script script gold-text reveal">Gallery</h2>
+      <div class="masonry" id="masonry"></div>
+    </div>
+  </section>
+
+  <!-- 8. TOAST -->
+  <section class="sec sec-toast" id="toastSec" aria-labelledby="toastTitle">
+    <div class="wrap narrow reveal">
+      <h2 id="toastTitle" class="h-script script gold-text">Wedding Toast</h2>
+      <div class="toast-lines" id="toastLines"></div>
+    </div>
+  </section>
+
+  <!-- 9. RSVP -->
+  <section class="sec sec-paper" id="rsvp" aria-labelledby="rsvpTitle">
+    <div class="wrap narrow">
+      <h2 id="rsvpTitle" class="h-sec reveal">RSVP</h2>
+      <p class="lead reveal">Kindly let us know if you will be joining us. If you are coming, you will receive a personal QR entry pass to show at the gate.</p>
+
+      <form id="rsvpForm" class="form reveal" novalidate>
+        <div class="field">
+          <label for="rName">Full name</label>
+          <input id="rName" name="name" type="text" autocomplete="name" required aria-describedby="rNameErr">
+          <p class="err" id="rNameErr" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="rPhone">Phone number</label>
+          <input id="rPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="rPhoneErr" placeholder="e.g. 08012345678">
+          <p class="err" id="rPhoneErr" role="alert"></p>
+        </div>
+        <fieldset class="field">
+          <legend>Will you attend?</legend>
+          <div class="choice-row">
+            <label class="choice"><input type="radio" name="attending" value="Joyfully accept" required> <span>Joyfully accept</span></label>
+            <label class="choice"><input type="radio" name="attending" value="Regretfully decline"> <span>Regretfully decline</span></label>
+          </div>
+          <p class="err" id="rAttErr" role="alert"></p>
+        </fieldset>
+        <div class="field" id="guestsField">
+          <label for="rGuests">Number of guests (including you)</label>
+          <select id="rGuests" name="guests" aria-describedby="rGuestsErr">
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option>
+          </select>
+          <p class="err" id="rGuestsErr" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="rMsg">Message to the couple (optional)</label>
+          <textarea id="rMsg" name="message" rows="3" maxlength="400"></textarea>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-gold btn-block" id="rSubmit" type="submit">Send my RSVP</button>
+        <p class="form-note" id="rNote" role="status" aria-live="polite"></p>
+      </form>
+
+      <div id="rsvpDone" class="rsvp-done" hidden aria-live="polite">
+        <svg class="check" viewBox="0 0 52 52" width="72" height="72" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#c9a24b" stroke-width="2.5"/><path d="M15 27l8 8 15-17" fill="none" stroke="#c9a24b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 id="doneTitle" class="script gold-dark">Thank you!</h3>
+        <p id="doneText"></p>
+        <div id="passBox" class="pass" hidden>
+          <p class="pass-h">Your Entry Pass</p>
+          <div class="pass-qr"><canvas id="qrCanvas" width="240" height="240" role="img" aria-label="Your personal entry QR code"></canvas></div>
+          <p class="pass-name" id="passName"></p>
+          <p class="pass-code" id="passCode"></p>
+          <p class="pass-note">Please screenshot or download this pass and show it at the gate. It is unique to you and works for your whole party.</p>
+          <div class="btn-row">
+            <button class="btn btn-gold" id="qrDownload" type="button">Download QR</button>
+            <button class="btn btn-ghost-dark" id="qrWhatsapp" type="button">Share my pass</button>
+          </div>
+        </div>
+        <button class="linklike" id="rsvpAgain" type="button">Submit another response</button>
+      </div>
+
+      <div class="btn-row rsvp-alt reveal">
+        <a class="btn btn-ghost-dark" id="waBtn" href="#" target="_blank" rel="noopener">RSVP on WhatsApp</a>
+        <a class="btn btn-ghost-dark" id="callBtn" href="#">Call to RSVP</a>
+      </div>
+      <p class="saved-pass reveal" id="savedPassRow" hidden><button class="linklike" id="showSaved" type="button">Show my saved entry pass</button></p>
+    </div>
+  </section>
+
+  <!-- 10. GIFTS -->
+  <section class="sec sec-dark" id="gifts" aria-labelledby="giftTitle">
+    <div class="wrap narrow reveal">
+      <h2 id="giftTitle" class="h-script script gold-text">Gifts</h2>
+      <p class="lead light" data-cfg="gifts.message"></p>
+      <div class="bank">
+        <p class="bank-k">Bank</p><p class="bank-v" data-cfg="gifts.bank"></p>
+        <p class="bank-k">Account number</p><p class="bank-num gold-text" id="acctNum" data-cfg="gifts.number"></p>
+        <p class="bank-k">Account name</p><p class="bank-v" data-cfg="gifts.name"></p>
+        <button class="btn btn-gold" id="copyBtn" type="button">Copy account number</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. FAQ -->
+  <section class="sec sec-paper" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap narrow">
+      <h2 id="faqTitle" class="h-sec reveal">Good to Know</h2>
+      <div class="faq reveal" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- 12. VENDORS -->
+  <section class="sec sec-dark" id="vendors" aria-labelledby="venToTitle">
+    <div class="wrap">
+      <h2 id="venToTitle" class="h-script script gold-text reveal">With Gratitude To</h2>
+      <ul class="vendors reveal" id="vendorList"></ul>
+    </div>
+  </section>
+</main>
+
+<!-- 13. FOOTER -->
+<footer class="foot">
+  <div class="wrap narrow">
+    <svg class="foot-badge" width="64" height="46" aria-hidden="true"><use href="#rings"/></svg>
+    <p class="foot-hash gold-text" data-cfg="hashtag"></p>
+    <p class="foot-tag" data-cfg="tagline"></p>
+    <div class="arch"><img id="footImg" src="assets/g8-sm.webp" width="520" height="601" alt="Linti and Kwaha" loading="lazy"></div>
+    <p class="foot-thanks" data-cfg="footer.thanks"></p>
+    <button class="btn btn-gold" id="shareBtn" type="button">Share on WhatsApp</button>
+    <p class="foot-names script gold-text" data-cfg="footer.names"></p>
+  </div>
+</footer>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb-fig"><img id="lbImg" alt="" draggable="false"><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photo">&#8250;</button>
+  <p class="lb-count" id="lbCount" aria-live="polite"></p>
+</div>
+
+<noscript>
+  <div class="noscript"><h1>Linti &amp; Kwaha</h1><p>Saturday, 26th December 2026, 9:30 AM &middot; Yola, Adamawa State.</p><p>To RSVP please call <a href="tel:+2348039666713">+234 803 966 6713</a>.</p></div>
+</noscript>
+
+<script src="script.js"></script>
+</body>
+</html>

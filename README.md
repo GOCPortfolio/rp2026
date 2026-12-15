@@ -1,4 +1,4 @@
-# Linti & Kwaha | Royal Day — Wedding Invitation Website
+# Prince Richard & Princess Precious | Royal Day — Wedding Invitation Website
 
 Live address (once published): **https://gocportfolio.github.io/rp2026/**
 Wedding: Saturday, 26 December 2026 · 9:30 AM (Africa/Lagos) · hashtag **#26.12.26**

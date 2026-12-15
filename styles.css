@@ -1,5 +1,5 @@
 /* =========================================================
-   Linti & Kwaha | Royal Day  ·  styles
+   Prince Richard & Princess Precious | Royal Day  ·  styles
    Palette variables first: change colours here only.
    ========================================================= */
 :root{
@@ -126,7 +126,8 @@ button{font:inherit;color:inherit}
 .hero-hash{font-family:var(--font-label);font-weight:600;letter-spacing:.3em;font-size:.82rem;margin:0 0 4px}
 .hero-tag{font-family:var(--font-head);letter-spacing:.32em;text-transform:uppercase;font-size:.9rem;margin:0 0 4px;color:#e9dfc6}
 .hero-names{margin:0;line-height:.95;display:flex;flex-direction:column;align-items:center;font-weight:400}
-.hero-name{font-size:clamp(4.2rem,22vw,6.2rem);padding:0 .15em;display:block}
+.hero-name{font-size:clamp(2rem,11vw,4.4rem);padding:0;display:block;line-height:1.15;white-space:nowrap}
+.hero-year{font-family:var(--font-head);font-weight:700;letter-spacing:.4em;padding-left:.4em;font-size:1.3rem;margin-top:10px;display:block}
 .hero-amp{font-family:var(--font-head);font-size:1.5rem;color:var(--gold);margin:-4px 0}
 .hero-date{font-family:var(--font-head);letter-spacing:.28em;text-transform:uppercase;font-size:1.02rem;margin:20px 0 2px}
 .hero-city{font-family:var(--font-label);font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;margin:0;color:#cdbf9e}
@@ -287,7 +288,7 @@ button{font:inherit;color:inherit}
 .arch{width:230px;margin:0 auto 26px;padding:8px;border:1px solid var(--gold);border-radius:999px 999px 6px 6px}
 .arch img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 2px 2px}
 .foot-thanks{font-size:1.2rem;max-width:26em;margin:0 auto 24px;color:#e3d9c0}
-.foot-names{font-size:2.6rem;margin:26px 0 0;line-height:1.1}
+.foot-names{font-size:2.1rem;margin:26px 0 0;line-height:1.1}
 
 /* ---------- lightbox ---------- */
 .lightbox{position:fixed;inset:0;z-index:2000;background:rgba(6,6,6,.96);display:grid;place-items:center;touch-action:pan-y}
@@ -335,7 +336,8 @@ button{font:inherit;color:inherit}
   .hero-shade{background:linear-gradient(90deg,rgba(12,12,13,0) 55%,rgba(12,12,13,.96) 100%),linear-gradient(180deg,rgba(12,12,13,.25),rgba(12,12,13,0) 25%)}
   .hero-dots{bottom:26px}
   .hero-copy{margin-top:0;align-self:center;padding:60px 56px 60px 20px}
-  .hero-name{font-size:clamp(5rem,9vw,8.5rem)}
+  .hero-name{font-size:clamp(3rem,5.2vw,5.6rem)}
+  .hero-year{font-size:1.7rem}
   .hero-date{font-size:1.3rem}
   .scroll-cue{margin-top:40px}
   /* card */
@@ -361,7 +363,7 @@ button{font:inherit;color:inherit}
   .toast-lines p{font-size:1.75rem}
   .toast-lines p.last{font-size:2.2rem}
   .story-close{font-size:1.6rem}
-  .foot-names{font-size:3.4rem}
+  .foot-names{font-size:2.8rem}
   .lb-prev{left:28px}.lb-next{right:28px}
 }
 @media (min-width:1500px){

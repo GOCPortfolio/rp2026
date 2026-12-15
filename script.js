@@ -1,5 +1,5 @@
 /* =========================================================
-   Linti & Kwaha | Royal Day
+   Prince Richard & Princess Precious | Royal Day
    ALL editable text and settings live in CONFIG below.
    The app code underneath should never need editing.
    ========================================================= */
@@ -10,32 +10,32 @@ const CONFIG = {
   hashtag: '#26.12.26',
   tagline: 'Royal Day',
   city: 'Yola · Adamawa State',
-  coupleNames: 'Linti & Kwaha',
+  coupleNames: 'Prince Richard & Princess Precious',
 
   bride: {
-    hero: 'Linti',
+    hero: 'Princess Precious',
     title: 'Princess',
     given: 'Precious',
     surname: 'Ayuba Bashafa',
     parents: 'Daughter of the late Baba Ayuba Bajika (Ba’ashafa)'
   },
   groom: {
-    hero: 'Kwaha',
+    hero: 'Prince Richard',
     title: 'Prince',
     given: 'Richard',
     surname: 'Christopher',
     parents: 'Son of the late Supol Chief Christopher Nimfas Vauyi (Myekori)'
   },
 
-  dateShort: 'Saturday · 26th December 2026',
+  dateShort: 'Saturday · 26th December',
   dateLong: 'Saturday, 26th December 2026',
   timeLabel: '9:30 AM',
 
   event: {
     startISO: '2026-12-26T09:30:00+01:00',   // Africa/Lagos (WAT, UTC+1)
     hours: 6,
-    title: 'Linti & Kwaha | Royal Day Wedding',
-    description: 'Wedding Solemnization and Holy Matrimony of Linti & Kwaha (#26.12.26). Colour code: Black, White & Gold. Reception follows immediately at the Adamawa Television (ATV) Yola reception ground.'
+    title: 'Prince Richard & Princess Precious | Royal Day Wedding',
+    description: 'Wedding Solemnization and Holy Matrimony of Prince Richard & Princess Precious (#26.12.26). Colour code: Black, White & Gold. Reception follows immediately at the Adamawa Television (ATV) Yola reception ground.'
   },
 
   colours: [
@@ -46,9 +46,10 @@ const CONFIG = {
 
   hero: {
     slides: [
-      { src: 'assets/hero-1.webp', w: 960, h: 1052, alt: 'Linti and Kwaha hand in hand, smiling at each other' },
-      { src: 'assets/hero-2.webp', w: 960, h: 1052, alt: 'Linti holding her black feather fan as Kwaha stands beside her' },
-      { src: 'assets/hero-3.webp', w: 864, h: 1080, alt: 'Kwaha in white agbada kneeling beside Linti' }
+      { src: 'assets/hero-1.webp', w: 935, h: 1080, alt: 'Prince Richard and Princess Precious showing their rings' },
+      { src: 'assets/hero-2.webp', w: 960, h: 1052, alt: 'Prince Richard and Princess Precious hand in hand, smiling at each other' },
+      { src: 'assets/hero-3.webp', w: 960, h: 1052, alt: 'Prince Richard and Princess Precious relaxing on the grass in matching tees' },
+      { src: 'assets/hero-4.webp', w: 864, h: 1080, alt: 'Prince Richard in white agbada kneeling beside Princess Precious' }
     ],
     intervalMs: 6000
   },
@@ -112,14 +113,14 @@ const CONFIG = {
   },
 
   gallery: [
-    { id: 'g1', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Linti and Kwaha hand in hand, smiling at each other' },
-    { id: 'g4', fw: 935, fh: 1080, sw: 520, sh: 601, alt: 'Linti and Kwaha showing their rings' },
-    { id: 'g2', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Linti holding her black feather fan as Kwaha stands beside her' },
-    { id: 'g5', fw: 864, fh: 1080, sw: 520, sh: 650, alt: 'Linti and Kwaha embracing, Linti pointing to the sky' },
-    { id: 'g3', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Linti and Kwaha laughing together by the marble steps' },
-    { id: 'g6', fw: 864, fh: 1080, sw: 520, sh: 650, alt: 'Kwaha in white agbada kneeling beside Linti' },
-    { id: 'g7', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Linti and Kwaha relaxing on the grass in matching tees' },
-    { id: 'g8', fw: 934, fh: 1080, sw: 520, sh: 601, alt: 'Linti and Kwaha posing together in black and white' }
+    { id: 'g1', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Prince Richard and Princess Precious hand in hand, smiling at each other' },
+    { id: 'g4', fw: 935, fh: 1080, sw: 520, sh: 601, alt: 'Prince Richard and Princess Precious showing their rings' },
+    { id: 'g2', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Princess Precious holding her black feather fan as Prince Richard stands beside her' },
+    { id: 'g5', fw: 864, fh: 1080, sw: 520, sh: 650, alt: 'Prince Richard and Princess Precious embracing, Princess Precious pointing to the sky' },
+    { id: 'g3', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Prince Richard and Princess Precious laughing together by the marble steps' },
+    { id: 'g6', fw: 864, fh: 1080, sw: 520, sh: 650, alt: 'Prince Richard in white agbada kneeling beside Princess Precious' },
+    { id: 'g7', fw: 960, fh: 1052, sw: 520, sh: 570, alt: 'Prince Richard and Princess Precious relaxing on the grass in matching tees' },
+    { id: 'g8', fw: 934, fh: 1080, sw: 520, sh: 601, alt: 'Prince Richard and Princess Precious posing together in black and white' }
   ],
 
   toast: [
@@ -128,7 +129,7 @@ const CONFIG = {
     'At the right time, I, the Lord,',
     'will make it happen quickly.',
     'So raise your glasses, family and friends,',
-    'To Linti & Kwaha, on their Royal Day!'
+    'To Prince Richard & Princess Precious, on their Royal Day!'
   ],
 
   contact: {
@@ -167,7 +168,7 @@ const CONFIG = {
     },
     {
       q: 'Who created this beautiful wedding website?',
-      html: '<p>This website was proudly designed by <strong>G.O.C | Brand Strategist × AI</strong>, where we create beautiful, personalized digital wedding experiences.</p><p>Planning your wedding? Let’s create yours too!</p><p><a class="btn btn-gold" href="https://wa.me/2348027134537?text=Hello%20G.O.C%2C%20I%20saw%20the%20Linti%20%26%20Kwaha%20wedding%20website%20and%20I%27d%20love%20one%20for%20my%20wedding." target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>'
+      html: '<p>This website was proudly designed by <strong>G.O.C | Brand Strategist × AI</strong>, where we create beautiful, personalized digital wedding experiences.</p><p>Planning your wedding? Let’s create yours too!</p><p><a class="btn btn-gold" href="https://wa.me/2348027134537?text=Hello%20G.O.C%2C%20I%20saw%20the%20Prince%20Richard%20%26%20Princess%20Precious%20wedding%20website%20and%20I%27d%20love%20one%20for%20my%20wedding." target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>'
     }
   ],
 
@@ -183,10 +184,10 @@ const CONFIG = {
 
   footer: {
     thanks: 'Thank you for sharing in our joy. Your presence and your prayers mean the world to us.',
-    names: 'Linti & Kwaha'
+    names: 'Prince Richard & Princess Precious'
   },
 
-  shareMessage: 'You are invited to celebrate the wedding of Linti & Kwaha, Saturday 26th December 2026. #26.12.26',
+  shareMessage: 'You are invited to celebrate the wedding of Prince Richard & Princess Precious, Saturday 26th December 2026. #26.12.26',
 
   music: { src: 'assets/music.mp3', volume: 0.55 },
 
@@ -314,13 +315,13 @@ const CONFIG = {
   $('#gcalBtn').href = gcal;
   function icsEsc(s) { return String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n'); }
   $('#icsBtn').addEventListener('click', function () {
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Linti and Kwaha//Wedding//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
-      'UID:linti-kwaha-wedding-26122026@gocportfolio.github.io', 'DTSTAMP:' + fmtUTC(Date.now()),
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Prince Richard and Princess Precious//Wedding//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+      'UID:prince-richard-princess-precious-wedding-26122026@gocportfolio.github.io', 'DTSTAMP:' + fmtUTC(Date.now()),
       'DTSTART:' + fmtUTC(startMs), 'DTEND:' + fmtUTC(endMs),
       'SUMMARY:' + icsEsc(CONFIG.event.title), 'LOCATION:' + icsEsc(cer.address),
       'DESCRIPTION:' + icsEsc(CONFIG.event.description + ' ' + CONFIG.siteUrl), 'END:VEVENT', 'END:VCALENDAR'];
     var blob = new Blob([lines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
-    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'Linti-Kwaha-Wedding.ics';
+    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'Prince-Richard-Princess-Precious-Wedding.ics';
     document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
     toast('Calendar file downloaded');
   });

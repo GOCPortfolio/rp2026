@@ -1,5 +1,5 @@
 /**
- * Linti & Kwaha | Royal Day — RSVP + QR entry-pass verification
+ * Prince Richard & Princess Precious | Royal Day — RSVP + QR entry-pass verification
  *
  * What this does
  *  1. doPost  : receives RSVPs from the website and appends a row to the "RSVPs" sheet.
@@ -189,6 +189,6 @@ function page_(title, body, colour) {
     '.sm{font-size:14px;color:#555}.ok{font-size:20px}' +
     'input,button{font-size:18px;padding:12px;border-radius:8px;border:1.5px solid #999;margin:6px 0;width:100%;box-sizing:border-box}' +
     'button{background:' + colour + ';color:#fff;border:0;font-weight:700}</style></head><body>' +
-    '<h2 style="margin:0">Linti &amp; Kwaha · Royal Day</h2><div class="card">' + body + '</div></body></html>';
+    '<h2 style="margin:0">Prince Richard &amp; Princess Precious · Royal Day</h2><div class="card">' + body + '</div></body></html>';
   return HtmlService.createHtmlOutput(html).setTitle(title).addMetaTag('viewport', 'width=device-width, initial-scale=1');
 }
